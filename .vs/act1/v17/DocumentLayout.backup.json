@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Medina\\Downloads\\Programming Files\\visual basic\\act1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D556A564-29E7-43C9-8773-12C6061FA3AA}|act1\\act1.csproj|c:\\users\\medina\\downloads\\programming files\\visual basic\\act1\\act1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D556A564-29E7-43C9-8773-12C6061FA3AA}|act1\\act1.csproj|solutionrelative:act1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D556A564-29E7-43C9-8773-12C6061FA3AA}|act1\\act1.csproj|c:\\users\\medina\\downloads\\programming files\\visual basic\\act1\\act1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D556A564-29E7-43C9-8773-12C6061FA3AA}|act1\\act1.csproj|solutionrelative:act1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Medina\\Downloads\\Programming Files\\visual basic\\act1\\act1\\Form1.cs",
+              "RelativeDocumentMoniker": "act1\\Form1.cs",
+              "ToolTip": "C:\\Users\\Medina\\Downloads\\Programming Files\\visual basic\\act1\\act1\\Form1.cs*",
+              "RelativeToolTip": "act1\\Form1.cs*",
+              "ViewState": "AgIAACgAAAAAmpmZmZkkwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T04:29:28.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Medina\\Downloads\\Programming Files\\visual basic\\act1\\act1\\Form1.cs",
+              "RelativeDocumentMoniker": "act1\\Form1.cs",
+              "ToolTip": "C:\\Users\\Medina\\Downloads\\Programming Files\\visual basic\\act1\\act1\\Form1.cs [Design]*",
+              "RelativeToolTip": "act1\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T03:42:51.838Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

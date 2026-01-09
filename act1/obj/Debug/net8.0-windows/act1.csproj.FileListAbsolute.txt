@@ -1,0 +1,17 @@
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\bin\Debug\net8.0-windows\act1.exe
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\bin\Debug\net8.0-windows\act1.deps.json
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\bin\Debug\net8.0-windows\act1.runtimeconfig.json
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\bin\Debug\net8.0-windows\act1.dll
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\bin\Debug\net8.0-windows\act1.pdb
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.Form1.resources
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.Properties.Resources.resources
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.csproj.GenerateResource.cache
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.AssemblyInfoInputs.cache
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.AssemblyInfo.cs
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.csproj.CoreCompileInputs.cache
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.dll
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\refint\act1.dll
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.pdb
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\act1.genruntimeconfig.cache
+C:\Users\Medina\Downloads\Programming Files\visual basic\act1\act1\obj\Debug\net8.0-windows\ref\act1.dll
